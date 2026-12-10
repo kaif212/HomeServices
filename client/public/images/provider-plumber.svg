@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DCE8F8"/>
+      <stop offset="100%" stop-color="#F2F6FC"/>
+    </linearGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E60C6"/>
+      <stop offset="100%" stop-color="#0E3C8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="420" fill="url(#bg)"/>
+  <ellipse cx="200" cy="405" rx="135" ry="22" fill="#CBD8EC" opacity="0.5"/>
+  <!-- Torso / Blue Coveralls -->
+  <path d="M98 420 L114 252 Q122 226 164 218 L236 218 Q278 226 286 252 L302 420 Z" fill="url(#suit)"/>
+  <!-- Collar & Zip -->
+  <path d="M168 218 L200 264 L232 218 Z" fill="#174EA6"/>
+  <line x1="200" y1="264" x2="200" y2="415" stroke="#0B2E6B" stroke-width="3"/>
+  <!-- Pockets & Toolbelt -->
+  <rect x="134" y="274" width="38" height="36" rx="5" fill="#154696" stroke="#3B82F6" stroke-opacity="0.4"/>
+  <rect x="228" y="274" width="38" height="36" rx="5" fill="#154696" stroke="#3B82F6" stroke-opacity="0.4"/>
+  <rect x="108" y="362" width="184" height="24" rx="6" fill="#78350F"/>
+  <rect x="184" y="358" width="32" height="30" rx="4" fill="#94A3B8"/>
+  <!-- Crossed Arms -->
+  <path d="M108 268 Q94 316 126 334 L244 334 Q282 328 282 288 L256 276 Q254 304 226 306 L146 306 Q132 296 134 268 Z" fill="#2563EB"/>
+  <path d="M132 308 L230 318 Q250 320 258 338 L142 338 Q122 334 132 308 Z" fill="#1D4ED8"/>
+  <!-- Neck & Head -->
+  <rect x="178" y="182" width="44" height="44" rx="16" fill="#E8B490"/>
+  <ellipse cx="200" cy="142" rx="46" ry="54" fill="#F2C2A0"/>
+  <!-- Ears -->
+  <ellipse cx="153" cy="146" rx="8" ry="13" fill="#E8B490"/>
+  <ellipse cx="247" cy="146" rx="8" ry="13" fill="#E8B490"/>
+  <!-- Beard & Hair -->
+  <path d="M156 146 Q158 196 200 202 Q242 196 244 146 Q238 172 200 176 Q162 172 156 146 Z" fill="#2C1E18"/>
+  <path d="M180 166 Q200 172 220 166" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- Eyes & Brows -->
+  <circle cx="182" cy="134" r="4.2" fill="#1E293B"/>
+  <circle cx="218" cy="134" r="4.2" fill="#1E293B"/>
+  <path d="M172 123 Q182 119 192 123" stroke="#2C1E18" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M208 123 Q218 119 228 123" stroke="#2C1E18" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <!-- Blue Hard Hat -->
+  <path d="M148 116 Q152 62 200 60 Q248 62 252 116 Z" fill="#1D70D8"/>
+  <rect x="188" y="60" width="24" height="46" rx="8" fill="#2B82EE"/>
+  <path d="M138 116 Q200 105 262 116 Q264 126 200 122 Q136 126 138 116 Z" fill="#1558B0"/>
+</svg>
